@@ -10,7 +10,9 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemNameBlockItem;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.component.Consumables;
+import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
 
 public class CBBItems {
 
@@ -21,7 +23,7 @@ public class CBBItems {
     public static ItemEntry<ToolTippedItem> SUDAFED;
     public static ItemEntry<ToolTippedItem> SUDAFED_BOX;
     public static ItemEntry<ToolTippedItem> EPHEDRA;
-    public static ItemEntry<ItemNameBlockItem> EPHEDRA_SEEDS;
+    public static ItemEntry<BlockItem> EPHEDRA_SEEDS;
     public static ItemEntry<Item> WHITE_PHOSPHORUS;
     public static ItemEntry<Item> RED_PHOSPHORUS;
     public static ItemEntry<Item> BRINE;
@@ -41,7 +43,7 @@ public class CBBItems {
     public static void register(Registrate REGISTRATE) {
 
         POPCORNERS = REGISTRATE.item("popcorners", Item::new)
-                .properties(p -> p.food(new FoodProperties.Builder().nutrition(2).saturationModifier(1f).fast().build()))
+                .properties(p -> p.food(new FoodProperties.Builder().nutrition(2).saturationModifier(1f).build(), Consumables.defaultFood().consumeSeconds(0.8F).build()))
                 .register();
         PACKED_FLOUR = REGISTRATE.item("packed_flour", Item::new)
                 .register();
@@ -55,7 +57,7 @@ public class CBBItems {
                 .register();
         EPHEDRA = REGISTRATE.item("ephedra", p -> new ToolTippedItem("ephedra_tooltip", p))
                 .register();
-        EPHEDRA_SEEDS = REGISTRATE.item("ephedra_seeds", p -> new ItemNameBlockItem(CBBBlocks.EPHEDRA_CROP_BLOCK.get(), p))
+        EPHEDRA_SEEDS = REGISTRATE.item("ephedra_seeds", p -> new BlockItem(CBBBlocks.EPHEDRA_CROP_BLOCK.get(), p.useItemDescriptionPrefix()))
                 .register();
         WHITE_PHOSPHORUS = REGISTRATE.item("white_phosphorus", Item::new)
                 .register();
@@ -78,8 +80,7 @@ public class CBBItems {
                 .properties(p -> p.food(new FoodProperties.Builder()
                         .alwaysEdible()
                         .nutrition(1)
-                        .effect(() -> new MobEffectInstance(MobEffects.POISON, 60, 4), 1)
-                        .build()
+                        .build(), Consumables.defaultFood().onConsume(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(MobEffects.POISON, 60, 4), 1F)).build()
                 ))
                 .register();
         ALUMINOSILICATE_CATALYST = REGISTRATE.item("aluminosilicate_catalyst", NonConsumedCatalystItem::new)

@@ -12,7 +12,6 @@
   "block.createbb.tray": "Tray",
   "block.createbb.white_meth_tray": "White Stuff Tray",
   "block.createbb.ephedra_crop_block": "Ephedra Crop",
-
   "item.createbb.copper_zinc_catalyst": "Copper-Zinc Catalyst",
   "item.createbb.cyanide": "Cyanide",
   "item.createbb.aluminosilicate_catalyst": "Aluminosilicate Catalyst",
@@ -23,7 +22,6 @@
   "item.createbb.nitrogen": "Nitrogen",
   "item.createbb.blue_meth": "Blue Stuff",
   "block.createbb.blue_meth_tray": "Blue Stuff Tray",
-
   "fluid.createbb.liquid_methamphetamine": "Liquid White Stuff",
   "fluid.createbb.liquid_blue_methamphetamine": "Liquid Blue Stuff",
   "fluid.createbb.methylamine": "Methylamine",
@@ -34,7 +32,6 @@
   "fluid.createbb.phenylacetic_acid": "Phenylacetic Acid",
   "fluid.createbb.acetic_anhydride": "Acetic Anhydride",
   "fluid.createbb.phenylacetone": "Phenylacetone",
-
   "item.createbb.liquid_methamphetamine_bucket": "Liquid White Stuff Bucket",
   "item.createbb.liquid_blue_methamphetamine_bucket": "Liquid Blue Stuff Bucket",
   "item.createbb.methylamine_bucket": "Methylamine Bucket",
@@ -45,27 +42,23 @@
   "item.createbb.phenylacetic_acid_bucket": "Phenylacetic Acid Bucket",
   "item.createbb.acetic_anhydride_bucket": "Acetic Anhydride Bucket",
   "item.createbb.phenylacetone_bucket": "Phenylacetone Bucket",
-
   "item.createbb.match": "Match",
   "block.createbb.brass_call_bell": "Brass Call Bell",
   "block.createbb.trapped_brass_call_bell": "Trapped Brass Call Bell",
-
   "sudafed_tooltip": "§8'sudos.",
   "not_consumed_tooltip": "§8Not consumed on use.",
   "sudafed_box_tooltip": "§8Box of 'sudos.",
   "match_tooltip": "§8Single-use firestarter.",
   "brass_call_bell_tooltip": "§8Ding!",
   "ephedra_tooltip": "§8Buy it from farmers.",
-
   "creativetab.createbb.createbb": "Create: Broken Bad",
-
   "item.createbb.packed_flour": "Packed Flour",
   "item.createbb.popcorners": "Popcorners",
-
   "painting.createbb.los_pollos_hermanos_1x1.author": "Humberto Puentes-Segura",
   "painting.createbb.los_pollos_hermanos_1x1.title": "Los Pollos Hermanos (1x1)",
   "painting.createbb.los_pollos_hermanos_2x2.author": "Humberto Puentes-Segura",
   "painting.createbb.los_pollos_hermanos_2x2.title": "Los Pollos Hermanos (2x2)",
   "painting.createbb.saul.author": "Vince Gilligan",
-  "painting.createbb.saul.title": "Saul"
+  "painting.createbb.saul.title": "Saul",
+  "subtitles.createbb.brass_call_bell_ding": "Brass call bell rings"
 }

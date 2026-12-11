@@ -1,15 +1,13 @@
 {
   "type": "create:milling",
   "ingredients": [
-    {
-      "item": "createbb:sudafed"
-    }
+    "createbb:sudafed"
   ],
   "results": [
     {
       "id": "createbb:pseudophedrine",
-      "amount": 1
+      "count": 1
     }
   ],
-  "processingTime": 60
+  "processing_time": 60
 }

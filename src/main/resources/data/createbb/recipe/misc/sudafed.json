@@ -1,14 +1,12 @@
 {
   "type": "create:compacting",
   "ingredients": [
-    {
-      "item": "createbb:pseudophedrine"
-    }
+    "createbb:pseudophedrine"
   ],
   "results": [
     {
       "id": "createbb:sudafed",
-      "amount": 1
+      "count": 1
     }
   ]
 }

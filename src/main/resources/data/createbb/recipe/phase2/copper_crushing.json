@@ -1,15 +1,13 @@
 {
   "type": "create:crushing",
   "ingredients": [
-    {
-      "tag": "c:ingots/copper"
-    }
+    "#c:ingots/copper"
   ],
   "results": [
     {
       "id": "createbb:crushed_copper",
-      "amount": 1
+      "count": 1
     }
   ],
-  "processingTime": 25
+  "processing_time": 25
 }

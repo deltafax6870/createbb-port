@@ -4,9 +4,7 @@
     "AAA"
   ],
   "key": {
-    "A": {
-      "tag": "c:plates/iron"
-    }
+    "A": "#c:plates/iron"
   },
   "result": {
     "id": "createbb:tray",

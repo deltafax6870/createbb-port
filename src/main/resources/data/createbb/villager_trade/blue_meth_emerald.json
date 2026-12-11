@@ -1,0 +1,13 @@
+{
+  "wants": {
+    "id": "createbb:blue_meth",
+    "count": 1
+  },
+  "gives": {
+    "id": "minecraft:emerald",
+    "count": 3
+  },
+  "max_uses": 10,
+  "xp": 8,
+  "reputation_discount": 0.02
+}

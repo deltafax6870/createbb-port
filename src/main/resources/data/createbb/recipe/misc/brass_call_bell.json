@@ -5,12 +5,8 @@
     "###"
   ],
   "key": {
-    "S": {
-      "tag": "c:plates/brass"
-    },
-    "#": {
-      "tag": "c:ingots/brass"
-    }
+    "S": "#c:plates/brass",
+    "#": "#c:ingots/brass"
   },
   "result": {
     "id": "createbb:brass_call_bell"

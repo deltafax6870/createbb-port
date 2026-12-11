@@ -5,12 +5,10 @@
     "SS"
   ],
   "key": {
-    "S": {
-      "item": "createbb:sudafed"
-    }
+    "S": "createbb:sudafed"
   },
   "result": {
     "id": "createbb:sudafed_box",
-    "amount": 1
+    "count": 1
   }
 }

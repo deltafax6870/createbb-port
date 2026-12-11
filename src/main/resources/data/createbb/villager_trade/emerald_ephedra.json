@@ -1,0 +1,13 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 2
+  },
+  "gives": {
+    "id": "createbb:ephedra",
+    "count": 8
+  },
+  "max_uses": 10,
+  "xp": 8,
+  "reputation_discount": 0.02
+}

@@ -2,7 +2,7 @@ package com.jetpacker06.CreateBrokenBad.register;
 
 import com.jetpacker06.CreateBrokenBad.CreateBrokenBad;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -18,7 +18,7 @@ public class AllSoundEvents {
     private static DeferredHolder<SoundEvent, SoundEvent> register(String name) {
         return SOUND_EVENTS.register(name, () ->
                 SoundEvent.createFixedRangeEvent(
-                        ResourceLocation.fromNamespaceAndPath(CreateBrokenBad.MOD_ID, name),
+                        Identifier.fromNamespaceAndPath(CreateBrokenBad.MOD_ID, name),
                         16f
                 )
         );

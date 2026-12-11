@@ -78,7 +78,7 @@ public class BrassCallBellBlock extends BaseEntityBlock {
         state = state.setValue(DOWN, true);
         level.setBlock(pos, state, 3);
         level.playSound(player, pos, AllSoundEvents.BRASS_CALL_BELL_DING.get(), SoundSource.BLOCKS, 2f, 1f);
-        return InteractionResult.sidedSuccess(level.isClientSide);
+        return InteractionResult.SUCCESS;
     }
 
     @Override
@@ -92,13 +92,6 @@ public class BrassCallBellBlock extends BaseEntityBlock {
         return new BrassCallBellBlockEntity(CBBBlockEntityTypes.BRASS_CALL_BELL.get(), pos, state);
     }
 
-    @Override
-    public void onRemove(@NotNull BlockState state, @NotNull Level level, @NotNull BlockPos pos,
-                         @NotNull BlockState newState, boolean isMoving) {
-        if (!state.is(newState.getBlock())) {
-            super.onRemove(state, level, pos, newState, isMoving);
-        }
-    }
 
     @Nullable
     @Override

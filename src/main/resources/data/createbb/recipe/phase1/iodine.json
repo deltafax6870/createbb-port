@@ -1,14 +1,12 @@
 {
   "type": "create:mixing",
   "ingredients": [
-    {
-      "item": "createbb:brine"
-    }
+    "createbb:brine"
   ],
   "results": [
     {
       "id": "createbb:iodine",
-      "amount": 1
+      "count": 1
     }
   ]
 }

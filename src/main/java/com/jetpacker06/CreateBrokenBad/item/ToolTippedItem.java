@@ -7,6 +7,8 @@ import net.minecraft.world.item.TooltipFlag;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
+import java.util.function.Consumer;
+import net.minecraft.world.item.component.TooltipDisplay;
 
 public class ToolTippedItem extends Item {
     private final String tooltipKey;
@@ -17,7 +19,7 @@ public class ToolTippedItem extends Item {
     }
 
     @Override
-    public void appendHoverText(@NotNull ItemStack stack, Item.@NotNull TooltipContext context, List<Component> tooltip, @NotNull TooltipFlag flag) {
-        tooltip.add(Component.translatable(tooltipKey));
+    public void appendHoverText(@NotNull ItemStack stack, Item.@NotNull TooltipContext context, TooltipDisplay display, Consumer<Component> tooltip, @NotNull TooltipFlag flag) {
+        tooltip.accept(Component.translatable(tooltipKey));
     }
 }

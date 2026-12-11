@@ -1,9 +1,7 @@
 {
   "type": "create:mixing",
   "ingredients": [
-    {
-      "item": "createbb:nitrogen"
-    }
+    "createbb:nitrogen"
   ],
   "results": [
     {

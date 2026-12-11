@@ -5,12 +5,8 @@
     "B"
   ],
   "key": {
-    "B": {
-      "item": "minecraft:stick"
-    },
-    "A": {
-      "item": "createbb:red_phosphorus"
-    }
+    "B": "minecraft:stick",
+    "A": "createbb:red_phosphorus"
   },
   "result": {
     "id": "createbb:match",

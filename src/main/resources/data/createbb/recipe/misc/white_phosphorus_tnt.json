@@ -6,12 +6,8 @@
     "ABA"
   ],
   "key": {
-    "A": {
-      "tag": "createbb:tnt_powders"
-    },
-    "B": {
-      "tag": "forge:sand"
-    }
+    "A": "#createbb:tnt_powders",
+    "B": "#minecraft:sand"
   },
   "result": {
     "id": "minecraft:tnt",

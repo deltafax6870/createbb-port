@@ -1,7 +1,7 @@
 plugins {
     id 'java-library'
     id 'maven-publish'
-    id 'net.neoforged.moddev' version '2.0.107'
+    id 'net.neoforged.moddev' version '2.0.140'
     id 'idea'
 }
 
@@ -41,17 +41,13 @@ base {
     archivesName = mod_id
 }
 
-// Mojang ships Java 21 to end users in 1.21.1, so mods should target Java 21.
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+// Minecraft 26.1.2 requires Java 25.
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 neoForge {
     // Specify the version of NeoForge to use.
     version = project.neo_version
 
-    parchment {
-        mappingsVersion = project.parchment_mappings_version
-        minecraftVersion = project.parchment_minecraft_version
-    }
 
     // This line is optional. Access Transformers are automatically detected
     // accessTransformers = project.files('src/main/resources/META-INF/accesstransformer.cfg')
@@ -61,6 +57,8 @@ neoForge {
     runs {
         client {
             client()
+            gameDirectory = layout.projectDirectory.dir('.local/test-client-26.1.2')
+            jvmArguments.addAll(['-Xms512M', '-Xmx1536M'])
 
             // Comma-separated list of namespaces to load gametests from. Empty = all namespaces.
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
@@ -68,6 +66,8 @@ neoForge {
 
         server {
             server()
+            gameDirectory = layout.projectDirectory.dir('.local/test-server-26.1.2')
+            jvmArguments.addAll(['-Xms512M', '-Xmx2G'])
             programArgument '--nogui'
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
@@ -102,7 +102,7 @@ neoForge {
             // Recommended logging level for the console
             // You can set various levels here.
             // Please read: https://stackoverflow.com/questions/2031163/when-to-use-the-different-log-levels
-            logLevel = org.slf4j.event.Level.DEBUG
+            logLevel = org.slf4j.event.Level.INFO
         }
     }
 
@@ -150,18 +150,9 @@ dependencies {
     // http://www.gradle.org/docs/current/userguide/artifact_dependencies_tutorial.html
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
 
-    // JEI
-    // compile against the JEI API but do not include it at runtime
-    compileOnly("mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}")
-    // at runtime, use the full JEI jar for NeoForge
-    runtimeOnly("mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}")
+    implementation files(providers.gradleProperty('createAdaptedJar').get())
+    implementation fileTree(dir: '.local/dependencies', include: ['*.jar'])
 
-    // Create and related
-    implementation("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
-    implementation("net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}")
-    compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}")
-    runtimeOnly("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
-    implementation("com.tterrag.registrate:Registrate:${registrate_version}")
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
@@ -218,5 +209,19 @@ idea {
 // Preserve original creator links and licensing in source-built artifacts.
 tasks.named('jar') {
     from('LICENSE.md')
+    from('CREDITS.txt')
+    from('UPSTREAM.md')
     from('licenses') { into 'licenses' }
+}
+
+// Allow a disposable development server to accept console commands.
+tasks.named('runServer') { standardInput = System.in }
+
+// Explicit development checks are excluded from the distributed mod.
+if (providers.gradleProperty('portSmoke').isPresent()) {
+    def checks = sourceSets.create('portSmoke') {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+    neoForge.mods { port_smoke { sourceSet checks } }
 }

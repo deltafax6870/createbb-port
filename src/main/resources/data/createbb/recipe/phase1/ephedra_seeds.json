@@ -4,9 +4,7 @@
     "E"
   ],
   "key": {
-    "E": {
-      "item": "createbb:ephedra"
-    }
+    "E": "createbb:ephedra"
   },
   "result": {
     "id": "createbb:ephedra_seeds",

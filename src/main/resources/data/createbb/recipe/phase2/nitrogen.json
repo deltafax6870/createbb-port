@@ -6,20 +6,14 @@
   ],
   "key": {
     "A": [
-      {
-        "item": "minecraft:beetroot"
-      },
-      {
-        "item": "minecraft:beetroot_seeds"
-      },
-      {
-        "item": "minecraft:potato"
-      }
+      "minecraft:beetroot",
+      "minecraft:beetroot_seeds",
+      "minecraft:potato"
     ]
   },
   "result": {
     "id": "createbb:nitrogen",
-    "amount": 1
+    "count": 1
   },
   "accept_mirrored": true
 }

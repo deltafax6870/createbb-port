@@ -1,16 +1,14 @@
 {
   "type": "create:crushing",
   "ingredients": [
-    {
-      "item": "minecraft:clay"
-    }
+    "minecraft:clay"
   ],
   "results": [
     {
       "id": "createbb:aluminosilicate_bit",
       "chance": 0.4,
-      "amount": 1
+      "count": 1
     }
   ],
-  "processingTime": 110
+  "processing_time": 110
 }

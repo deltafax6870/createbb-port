@@ -1,19 +1,16 @@
 {
   "type": "create:filling",
   "ingredients": [
+    "createbb:tray",
     {
-      "item": "createbb:tray"
-    },
-    {
-      "fluid": "createbb:liquid_methamphetamine",
-      "amount": 200,
-      "type": "neoforge:single"
+      "ingredient": "createbb:liquid_methamphetamine",
+      "amount": 200
     }
   ],
   "results": [
     {
       "id": "createbb:white_meth_tray",
-      "amount": 1
+      "count": 1
     }
   ]
 }

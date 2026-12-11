@@ -1,18 +1,10 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "createbb:aluminosilicate_chunk"
-    },
-    {
-      "item": "createbb:aluminosilicate_chunk"
-    },
-    {
-      "item": "createbb:aluminosilicate_chunk"
-    },
-    {
-      "item": "createbb:aluminosilicate_chunk"
-    }
+    "createbb:aluminosilicate_chunk",
+    "createbb:aluminosilicate_chunk",
+    "createbb:aluminosilicate_chunk",
+    "createbb:aluminosilicate_chunk"
   ],
   "result": {
     "id": "createbb:aluminosilicate_catalyst",

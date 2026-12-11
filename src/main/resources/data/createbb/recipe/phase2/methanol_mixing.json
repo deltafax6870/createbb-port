@@ -1,17 +1,12 @@
 {
   "type": "create:mixing",
   "ingredients": [
+    "#minecraft:coals",
     {
-      "tag": "minecraft:coals"
+      "ingredient": "createbb:hydrogen",
+      "amount": 50
     },
-    {
-      "fluid": "createbb:hydrogen",
-      "amount": 50,
-      "type": "neoforge:single"
-    },
-    {
-      "item": "createbb:copper_zinc_catalyst"
-    }
+    "createbb:copper_zinc_catalyst"
   ],
   "results": [
     {
@@ -20,7 +15,7 @@
     },
     {
       "id": "createbb:copper_zinc_catalyst",
-      "amount": 1
+      "count": 1
     }
   ]
 }

@@ -1,9 +1,7 @@
 {
   "type": "create:crushing",
   "ingredients": [
-    {
-      "item": "create:limestone"
-    }
+    "create:limestone"
   ],
   "results": [
     {
@@ -17,5 +15,5 @@
       "chance": 0.75
     }
   ],
-  "processingTime": 100
+  "processing_time": 100
 }

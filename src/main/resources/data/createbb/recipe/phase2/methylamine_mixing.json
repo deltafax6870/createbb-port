@@ -2,18 +2,14 @@
   "type": "create:mixing",
   "ingredients": [
     {
-      "fluid": "createbb:ammonia",
-      "amount": 5,
-      "type": "neoforge:single"
+      "ingredient": "createbb:ammonia",
+      "amount": 5
     },
     {
-      "fluid": "createbb:methanol",
-      "amount": 5,
-      "type": "neoforge:single"
+      "ingredient": "createbb:methanol",
+      "amount": 5
     },
-    {
-      "item": "createbb:aluminosilicate_catalyst"
-    }
+    "createbb:aluminosilicate_catalyst"
   ],
   "results": [
     {
@@ -22,7 +18,7 @@
     },
     {
       "id": "createbb:aluminosilicate_catalyst",
-      "amount": 1
+      "count": 1
     }
   ]
 }

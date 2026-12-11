@@ -2,14 +2,12 @@
   "type": "create:mixing",
   "ingredients": [
     {
-      "fluid": "createbb:phenylacetic_acid",
-      "amount": 50,
-      "type": "neoforge:single"
+      "ingredient": "createbb:phenylacetic_acid",
+      "amount": 50
     },
     {
-      "fluid": "createbb:acetic_anhydride",
-      "amount": 50,
-      "type": "neoforge:single"
+      "ingredient": "createbb:acetic_anhydride",
+      "amount": 50
     }
   ],
   "results": [

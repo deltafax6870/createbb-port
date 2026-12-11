@@ -16,3 +16,17 @@ mcmodsrepo/
 .classpath
 .project
 *.hprof
+
+.port-logs/
+
+# Private build inputs, runtime data and local diagnostics
+**/.local/
+**/.local-deps/
+**/.port-logs/
+**/logs/
+**/src/generated/resources/.cache/
+**/.env
+**/.env.*
+*.pem
+*.key
+*.hprof

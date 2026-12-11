@@ -2,14 +2,12 @@
   "type": "create:mixing",
   "ingredients": [
     {
-      "fluid": "createbb:phenylacetone",
-      "amount": 100,
-      "type": "neoforge:single"
+      "ingredient": "createbb:phenylacetone",
+      "amount": 100
     },
     {
-      "fluid": "createbb:methylamine",
-      "amount": 100,
-      "type": "neoforge:single"
+      "ingredient": "createbb:methylamine",
+      "amount": 100
     }
   ],
   "results": [

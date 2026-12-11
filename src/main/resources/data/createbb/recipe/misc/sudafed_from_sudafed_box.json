@@ -4,9 +4,7 @@
     "S"
   ],
   "key": {
-    "S": {
-      "item": "createbb:sudafed_box"
-    }
+    "S": "createbb:sudafed_box"
   },
   "result": {
     "id": "createbb:sudafed",

@@ -1,15 +1,11 @@
 {
   "type": "create:compacting",
   "ingredients": [
+    "createbb:packed_flour",
     {
-      "item": "createbb:packed_flour"
-    },
-    {
-      "fluid": "minecraft:water",
-      "amount": 125,
-      "type": "neoforge:single"
+      "ingredient": "minecraft:water",
+      "amount": 125
     }
-
   ],
   "results": [
     {

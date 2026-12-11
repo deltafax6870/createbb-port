@@ -1,14 +1,12 @@
 {
   "type": "create:mixing",
   "ingredients": [
-    {
-      "item": "createbb:white_phosphorus"
-    }
+    "createbb:white_phosphorus"
   ],
   "results": [
     {
       "id": "createbb:red_phosphorus",
-      "amount": 1
+      "count": 1
     }
   ],
   "heat_requirement": "heated"

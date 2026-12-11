@@ -7,9 +7,9 @@ import com.tterrag.registrate.builders.FluidBuilder;
 import com.tterrag.registrate.util.entry.FluidEntry;
 import com.tterrag.registrate.util.entry.ItemEntry;
 import net.minecraft.core.BlockPos;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.BucketItem;
-import net.minecraft.world.level.BlockAndTintGetter;
+import net.minecraft.client.renderer.block.BlockAndTintGetter;
 import net.minecraft.world.level.material.FluidState;
 import net.neoforged.neoforge.fluids.BaseFlowingFluid;
 import net.neoforged.neoforge.fluids.FluidStack;
@@ -17,8 +17,8 @@ import net.neoforged.neoforge.fluids.FluidStack;
 public class CBBFluids {
     public static Registrate REGISTRATE;
 
-    public static ResourceLocation still = ResourceLocation.withDefaultNamespace("block/water_still");
-    public static ResourceLocation flow = ResourceLocation.withDefaultNamespace("block/water_flow");
+    public static Identifier still = Identifier.withDefaultNamespace("block/water_still");
+    public static Identifier flow = Identifier.withDefaultNamespace("block/water_flow");
 
     public static FluidEntry<BaseFlowingFluid.Flowing> LIQUID_BLUE_METHAMPHETAMINE;
     public static FluidEntry<BaseFlowingFluid.Flowing> LIQUID_METHAMPHETAMINE;

@@ -24,6 +24,8 @@ import net.minecraft.world.level.gameevent.GameEvent;
 import org.jetbrains.annotations.NotNull;
 
 import java.util.List;
+import java.util.function.Consumer;
+import net.minecraft.world.item.component.TooltipDisplay;
 
 public class MatchItem extends Item {
     public MatchItem(Properties pProperties) {
@@ -46,11 +48,11 @@ public class MatchItem extends Item {
                 ItemStack itemstack = pContext.getItemInHand();
                 if (player instanceof ServerPlayer) {
                     CriteriaTriggers.PLACED_BLOCK.trigger((ServerPlayer)player, blockpos1, itemstack);
-                    itemstack.hurtAndBreak(1, player, LivingEntity.getSlotForHand(pContext.getHand()));
+                    itemstack.hurtAndBreak(1, player, pContext.getHand().asEquipmentSlot());
                     itemstack.shrink(1);
                 }
 
-                return InteractionResult.sidedSuccess(level.isClientSide());
+                return InteractionResult.SUCCESS;
             } else {
                 return InteractionResult.FAIL;
             }
@@ -59,15 +61,15 @@ public class MatchItem extends Item {
             level.setBlock(blockpos, blockstate.setValue(BlockStateProperties.LIT, Boolean.TRUE), 11);
             level.gameEvent(player, GameEvent.BLOCK_PLACE, blockpos);
             if (player != null) {
-                pContext.getItemInHand().hurtAndBreak(1, player, LivingEntity.getSlotForHand(pContext.getHand()));
+                pContext.getItemInHand().hurtAndBreak(1, player, pContext.getHand().asEquipmentSlot());
             }
 
-            return InteractionResult.sidedSuccess(level.isClientSide());
+            return InteractionResult.SUCCESS;
         }
     }
 
     @Override
-    public void appendHoverText(@NotNull ItemStack pStack, Item.@NotNull TooltipContext context, List<Component> pTooltipComponents, @NotNull TooltipFlag pIsAdvanced) {
-        pTooltipComponents.add(Component.translatable("match_tooltip"));
+    public void appendHoverText(@NotNull ItemStack pStack, Item.@NotNull TooltipContext context, TooltipDisplay display, Consumer<Component> pTooltipComponents, @NotNull TooltipFlag pIsAdvanced) {
+        pTooltipComponents.accept(Component.translatable("match_tooltip"));
     }
 }

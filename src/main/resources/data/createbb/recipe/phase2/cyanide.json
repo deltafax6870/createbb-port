@@ -1,15 +1,13 @@
 {
   "type": "create:crushing",
   "ingredients": [
-    {
-      "item": "minecraft:apple"
-    }
+    "minecraft:apple"
   ],
   "results": [
     {
       "id": "createbb:cyanide",
-      "amount": 1
+      "count": 1
     }
   ],
-  "processingTime": 25
+  "processing_time": 25
 }

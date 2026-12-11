@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[11,)"
+license="MIT"
+[[mods]]
+modId="port_smoke"
+version="1.0.0"
+displayName="Opt-in Port Verification"
+[[dependencies.port_smoke]]
+modId="createbb"
+type="required"
+versionRange="[4.1.0-port-26.1.2-SNAPSHOT]"
+ordering="AFTER"
+side="SERVER"

@@ -5,12 +5,8 @@
     "R"
   ],
   "key": {
-    "B": {
-      "item": "createbb:brass_call_bell"
-    },
-    "R": {
-      "item": "minecraft:redstone"
-    }
+    "B": "createbb:brass_call_bell",
+    "R": "minecraft:redstone"
   },
   "result": {
     "id": "createbb:trapped_brass_call_bell"

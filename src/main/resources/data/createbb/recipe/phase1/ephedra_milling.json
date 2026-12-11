@@ -1,9 +1,7 @@
 {
   "type": "create:milling",
   "ingredients": [
-    {
-      "item": "createbb:ephedra"
-    }
+    "createbb:ephedra"
   ],
   "results": [
     {
@@ -13,13 +11,13 @@
     {
       "id": "createbb:pseudophedrine",
       "count": 1,
-      "chance":0.5
+      "chance": 0.5
     },
     {
       "id": "createbb:ephedra_seeds",
       "count": 1,
-      "chance":1
+      "chance": 1
     }
   ],
-  "processingTime": 60
+  "processing_time": 60
 }
