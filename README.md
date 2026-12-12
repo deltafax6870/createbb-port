@@ -1,5 +1,7 @@
 # Create: Broken Bad — 1.21.1 port workspace
 
+[**Optimization report, benchmark data, and plots**](optimization.md) · [Reproduction and contribution guide](CONTRIBUTING.md)
+
 Source rebuild and compatibility work on [Create: Broken Bad](https://github.com/CreateBrokenBadDev/Create-Broken-Bad) by jetpacker06 and contributors.
 See [LICENSE.md](LICENSE.md) and [CREDITS.txt](CREDITS.txt) for original creator and asset attribution.
 
